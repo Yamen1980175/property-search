@@ -1,0 +1,256 @@
+.app-faq {
+  padding: 56px 24px 64px;
+  background: var(--ps-white);
+}
+
+.app-faq__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.app-faq__app-block {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 64px;
+  padding: 32px;
+  border: 2px dashed var(--ps-purple-deep);
+  border-radius: 12px;
+}
+
+.app-faq__app-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(24px, 2.5vw, 32px);
+  color: var(--ps-black);
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.app-faq__accent {
+  color: var(--ps-orange);
+}
+
+.app-faq__app-desc {
+  font-size: 15px;
+  color: var(--ps-black);
+  line-height: 1.6;
+  margin: 0 0 24px;
+  opacity: 0.9;
+}
+
+.app-faq__app-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 24px;
+  background: var(--ps-purple-deep);
+  color: var(--ps-white);
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+.app-faq__app-btn:hover {
+  background: var(--ps-purple);
+}
+
+.app-faq__app-visual {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.app-faq__qr {
+  width: 120px;
+  height: 120px;
+  background: var(--ps-black);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ps-white);
+  font-size: 12px;
+}
+
+.app-faq__phones {
+  position: relative;
+  height: 320px;
+}
+
+.app-faq__phone {
+  position: absolute;
+  width: 140px;
+  height: 260px;
+  border: 3px solid var(--ps-black);
+  border-radius: 24px;
+  background: var(--ps-white);
+}
+
+.app-faq__phone--back {
+  right: 0;
+  top: 20px;
+  transform: scale(0.9);
+  opacity: 0.8;
+}
+
+.app-faq__phone--front {
+  left: 0;
+  top: 0;
+}
+
+.app-faq__faq-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(24px, 2.5vw, 32px);
+  color: var(--ps-black);
+  margin: 0 0 12px;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.app-faq__faq-subtitle {
+  text-align: center;
+  font-size: 15px;
+  color: var(--ps-gray-muted);
+  margin: 0 0 40px;
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.app-faq__faq-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.app-faq__agent {
+  text-align: center;
+}
+
+.app-faq__agent-image {
+  width: 100%;
+  aspect-ratio: 3/4;
+  max-height: 360px;
+  background: linear-gradient(180deg, #4b5563 0%, #374151 100%);
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.app-faq__agent-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: var(--ps-black);
+  color: var(--ps-white);
+  border: none;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.app-faq__agent-btn:hover {
+  background: var(--ps-purple-deep);
+}
+
+.app-faq__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app-faq__item {
+  border-radius: 10px;
+  overflow: hidden;
+  background: #374151;
+  color: var(--ps-white);
+}
+
+.app-faq__item-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: transparent;
+  border: none;
+  color: var(--ps-white);
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.app-faq__item-btn:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+.app-faq__item-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--ps-black);
+  color: var(--ps-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.app-faq__item-q {
+  flex: 1;
+}
+
+.app-faq__item-icon {
+  width: 28px;
+  height: 28px;
+  background: var(--ps-white);
+  color: var(--ps-black);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+.app-faq__item-content {
+  padding: 0 20px 16px 64px;
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.app-faq__item-content p {
+  margin: 0;
+}
+
+
+@media (max-width: 900px) {
+  .app-faq__app-block {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .app-faq__app-visual {
+    justify-content: center;
+  }
+  .app-faq__faq-grid {
+    grid-template-columns: 1fr;
+  }
+  .app-faq__agent-image {
+    max-width: 240px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

@@ -1,0 +1,72 @@
+.how-it-works {
+  padding: 64px 24px;
+  background: var(--ps-gray-bg);
+}
+
+.how-it-works__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.how-it-works__title {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--ps-dark);
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.how-it-works__intro {
+  font-size: 16px;
+  color: var(--ps-dark);
+  opacity: 0.9;
+  text-align: center;
+  margin: 0 0 48px;
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.how-it-works__steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+}
+
+.how-it-works__step {
+  padding: 24px;
+  background: var(--ps-white);
+  border-radius: 12px;
+  border: 1px solid var(--ps-border);
+}
+
+.how-it-works__step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--ps-dark);
+  color: var(--ps-white);
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.how-it-works__step h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ps-dark);
+  margin: 0 0 8px;
+}
+
+.how-it-works__step p {
+  font-size: 14px;
+  color: var(--ps-gray-muted);
+  margin: 0;
+  line-height: 1.5;
+}

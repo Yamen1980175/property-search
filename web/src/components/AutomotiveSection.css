@@ -1,0 +1,86 @@
+.automotive {
+  padding: 56px 24px;
+  background: var(--ps-white);
+}
+
+.automotive__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.automotive__title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(28px, 3vw, 38px);
+  color: var(--ps-black);
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+}
+
+.automotive__title-accent {
+  color: var(--ps-orange);
+}
+
+.automotive__subtitle {
+  font-size: 16px;
+  color: var(--ps-gray-muted);
+  margin: 0 0 32px;
+}
+
+.automotive__cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x mandatory;
+}
+
+.automotive__card {
+  flex: 0 0 280px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  border: 1px solid var(--ps-border);
+  overflow: hidden;
+  background: var(--ps-white);
+  transition: box-shadow 0.2s, transform 0.1s;
+  scroll-snap-align: start;
+}
+
+.automotive__card:hover {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+.automotive__card-image {
+  height: 160px;
+  background: var(--ps-gray-bg);
+  background-size: cover;
+  background-position: center;
+}
+
+.automotive__card:nth-child(1) .automotive__card-image { background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%); }
+.automotive__card:nth-child(2) .automotive__card-image { background: linear-gradient(135deg, #374151 0%, #1f2937 100%); }
+.automotive__card:nth-child(3) .automotive__card-image { background: linear-gradient(135deg, #4b5563 0%, #374151 100%); }
+.automotive__card:nth-child(4) .automotive__card-image { background: linear-gradient(135deg, #9ca3af 0%, #6b7280 100%); }
+
+.automotive__card-title {
+  padding: 16px 16px 8px;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--ps-black);
+}
+
+.automotive__card-arrow {
+  align-self: flex-end;
+  margin: 0 16px 16px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--ps-border);
+  border-radius: 50%;
+  font-size: 18px;
+  color: var(--ps-black);
+}

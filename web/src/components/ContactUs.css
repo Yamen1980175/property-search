@@ -1,0 +1,35 @@
+.contact-us {
+  padding: 64px 24px;
+  background: var(--ps-white);
+}
+
+.contact-us__inner {
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-us__title {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--ps-dark);
+  margin: 0 0 16px;
+}
+
+.contact-us__intro {
+  font-size: 16px;
+  color: var(--ps-dark);
+  margin: 0 0 24px;
+}
+
+.contact-us__details {
+  font-size: 14px;
+  color: var(--ps-gray-muted);
+}
+
+.contact-us__details p {
+  margin: 8px 0;
+}

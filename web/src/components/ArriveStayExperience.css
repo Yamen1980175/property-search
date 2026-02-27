@@ -1,0 +1,196 @@
+.arrive-stay {
+  background: var(--ps-white);
+  padding: 56px 24px 0;
+}
+
+.arrive-stay__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.arrive-stay__headline {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(28px, 3vw, 40px);
+  color: var(--ps-black);
+  margin: 0 0 12px;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.arrive-stay__dot {
+  color: var(--ps-orange);
+}
+
+.arrive-stay__subtitle {
+  text-align: center;
+  font-size: 16px;
+  color: var(--ps-gray-muted);
+  margin: 0 0 32px;
+}
+
+.arrive-stay__cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+  scroll-snap-type: x mandatory;
+}
+
+.arrive-stay__card {
+  flex: 0 0 280px;
+  height: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  scroll-snap-align: start;
+}
+
+.arrive-stay__card-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.arrive-stay__card:nth-child(1) .arrive-stay__card-image { background: linear-gradient(135deg, #a8c5d4 0%, #6b8a9e 100%); }
+.arrive-stay__card:nth-child(2) .arrive-stay__card-image { background: linear-gradient(135deg, #e8d5c4 0%, #c4a574 100%); }
+.arrive-stay__card:nth-child(3) .arrive-stay__card-image { background: linear-gradient(135deg, #d4c4b0 0%, #9a8b76 100%); }
+.arrive-stay__card:nth-child(4) .arrive-stay__card-image { background: linear-gradient(135deg, #7eb8c4 0%, #4a9aa8 100%); }
+
+.arrive-stay__card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px 16px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.75));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.arrive-stay__card-title {
+  color: var(--ps-white);
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.arrive-stay__card-arrow {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ps-white);
+  color: var(--ps-black);
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.arrive-stay__divider {
+  height: 2px;
+  background: var(--ps-purple-deep);
+  margin: 48px 24px 0;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.arrive-stay__testimonial {
+  padding: 48px 24px 56px;
+}
+
+.arrive-stay__testimonial-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
+  align-items: center;
+}
+
+.arrive-stay__quote-block {
+  border: 2px dashed var(--ps-purple-deep);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.arrive-stay__quote-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(22px, 2.2vw, 28px);
+  color: var(--ps-black);
+  margin: 0 0 20px;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.arrive-stay__quote-accent {
+  color: var(--ps-orange);
+}
+
+.arrive-stay__quote-bio {
+  font-size: 15px;
+  color: var(--ps-black);
+  margin: 0;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.arrive-stay__profile {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--ps-gradient);
+  min-height: 380px;
+}
+
+.arrive-stay__profile-image {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%);
+  opacity: 0.9;
+}
+
+.arrive-stay__profile-quote-mark {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  font-size: 64px;
+  color: var(--ps-white);
+  opacity: 0.5;
+  font-family: Georgia, serif;
+}
+
+.arrive-stay__profile-label {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  background: var(--ps-white);
+  padding: 12px 16px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.arrive-stay__profile-label strong {
+  font-size: 16px;
+  color: var(--ps-black);
+}
+
+.arrive-stay__profile-label span {
+  font-size: 13px;
+  color: var(--ps-gray-muted);
+}
+
+@media (max-width: 900px) {
+  .arrive-stay__testimonial-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .arrive-stay__profile {
+    min-height: 320px;
+  }
+}

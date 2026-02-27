@@ -1,0 +1,21 @@
+<svg width="1440" height="752" viewBox="0 0 1440 752" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <rect width="1440" height="752" fill="white"/>
+  <!-- Three vertical image strips (placeholders  replace with image refs or use CSS background-images) -->
+  <rect x="952" y="80" width="136" height="592" rx="12" fill="url(#strip1)"/>
+  <rect x="1104" y="80" width="136" height="592" rx="12" fill="url(#strip2)"/>
+  <rect x="1256" y="80" width="136" height="592" rx="12" fill="url(#strip3)"/>
+  <defs>
+    <linearGradient id="strip1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7eb8c4"/>
+      <stop offset="100%" stop-color="#5a9aa6"/>
+    </linearGradient>
+    <linearGradient id="strip2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c4a574"/>
+      <stop offset="100%" stop-color="#8b7355"/>
+    </linearGradient>
+    <linearGradient id="strip3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a8b0b8"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </linearGradient>
+  </defs>
+</svg>
